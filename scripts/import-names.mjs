@@ -11,20 +11,20 @@ import {project} from './compile-content.mjs';
 
 // Endonyms, in the order shown in the picker. Canadian French is kept only where it differs from French.
 export const LANGUAGES=[
- {code:'de-DE',lang:'de',label:'Deutsch'},
- {code:'es-ES',lang:'es',label:'Español'},
- {code:'fr-FR',lang:'fr',label:'Français'},
- {code:'fr-CA',lang:'fr-CA',label:'Français (Canada)'},
- {code:'it-IT',lang:'it',label:'Italiano'},
- {code:'nl-NL',lang:'nl',label:'Nederlands'},
- {code:'pt-PT',lang:'pt-PT',label:'Português'},
- {code:'tr-TR',lang:'tr',label:'Türkçe'},
- {code:'ru-RU',lang:'ru',label:'Русский'},
- {code:'ar',lang:'ar',label:'العربية',dir:'rtl'},
- {code:'ja-JP',lang:'ja',label:'日本語'},
- {code:'ko-KR',lang:'ko',label:'한국어'},
- {code:'zh-Hans',lang:'zh-Hans',label:'简体中文'},
- {code:'zh-Hant',lang:'zh-Hant',label:'繁體中文'}
+ {code:'de-DE',lang:'de',label:'Deutsch',english:'German'},
+ {code:'es-ES',lang:'es',label:'Español',english:'Spanish'},
+ {code:'fr-FR',lang:'fr',label:'Français',english:'French'},
+ {code:'fr-CA',lang:'fr-CA',label:'Français (Canada)',english:'Canadian French'},
+ {code:'it-IT',lang:'it',label:'Italiano',english:'Italian'},
+ {code:'nl-NL',lang:'nl',label:'Nederlands',english:'Dutch'},
+ {code:'pt-PT',lang:'pt-PT',label:'Português',english:'Portuguese'},
+ {code:'tr-TR',lang:'tr',label:'Türkçe',english:'Turkish'},
+ {code:'ru-RU',lang:'ru',label:'Русский',english:'Russian'},
+ {code:'ar',lang:'ar',label:'العربية',english:'Arabic',dir:'rtl'},
+ {code:'ja-JP',lang:'ja',label:'日本語',english:'Japanese'},
+ {code:'ko-KR',lang:'ko',label:'한국어',english:'Korean'},
+ {code:'zh-Hans',lang:'zh-Hans',label:'简体中文',english:'Simplified Chinese'},
+ {code:'zh-Hant',lang:'zh-Hant',label:'繁體中文',english:'Traditional Chinese'}
 ];
 // Need pages and the game's concern each one is (the game has no name for Energy).
 export const NEED_KEYS={food:'Concern.Nutrition',hydration:'Concern.Hydration',heat:'Concern.Heat',community:'Concern.Community',fun:'Concern.Entertainment',wellness:'Concern.Wellness',cooling:'Concern.Refreshment'};

@@ -1,0 +1,1 @@
+New **Game names in other languages** pages list the game's own names for buildings, plants, resources, biomes, leaders, needs and levels in each of its 14 other languages, next to the English name and a link to its page. Search engines and AI tools can now find these names too: object pages carry them as structured data, and the pages are in the sitemap and `llms.txt`. [#138]
