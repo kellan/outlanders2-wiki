@@ -17,10 +17,14 @@ export function markContent(content,route,title){
 }
 
 export function searchPageContent(){
- return `<div class="page-header"><p class="eyebrow">SEARCH</p><h1>Search the wiki</h1><p class="lede">Every building, plant, resource, level and mechanic page. Narrow the results by section.</p></div><div id="search" class="site-search"></div><noscript><p>Search needs JavaScript. The <a href="./index/">A–Z index</a> lists every page.</p></noscript>`;
+ return `<div class="page-header"><p class="eyebrow">SEARCH</p><h1>Search the wiki</h1><p class="lede">Every building, plant, resource, level and mechanic page. Building, plant and resource names work in any of the game’s languages, so <span lang="de">Bäckerei</span> finds the Bakery. Narrow the results by section.</p></div><div id="search" class="site-search"></div><noscript><p>Search needs JavaScript. The <a href="./index/">A–Z index</a> lists every page.</p></noscript>`;
 }
 export function searchPageScripts(base){
- return `<link rel="stylesheet" href="${base}pagefind/pagefind-ui.css"><script src="${base}pagefind/pagefind-ui.js"></script><script>window.addEventListener('DOMContentLoaded',function(){var ui=new PagefindUI({element:'#search',bundlePath:'${base}pagefind/',showSubResults:true,showImages:false,openFilters:matchMedia('(min-width:701px)').matches?['section']:[],resetStyles:false,translations:{placeholder:'Search buildings, food, levels, mechanics…'}});var q=new URLSearchParams(location.search).get('q');if(q)ui.triggerSearch(q)})</script>`;
+ return `<link rel="stylesheet" href="${base}pagefind/pagefind-ui.css"><script src="${base}pagefind/pagefind-ui.js"></script><script>window.addEventListener('DOMContentLoaded',function(){var ui=new PagefindUI({element:'#search',bundlePath:'${base}pagefind/',showSubResults:true,showImages:false,openFilters:matchMedia('(min-width:701px)').matches?['section']:[],resetStyles:false,translations:{placeholder:'Search buildings, food, levels, mechanics…'},processTerm:toEnglish});var q=new URLSearchParams(location.search).get('q');fetch('${base}data/names.json').then(function(r){return r.json()}).then(function(d){names=[];Object.values(d.names).forEach(function(row){Object.values(row).forEach(function(v){names.push([norm(v),row.en])})})}).catch(function(){names=[]}).then(function(){if(q)ui.triggerSearch(q)})});
+// The index is English, so it drops Japanese, Chinese, Korean and Arabic text: a building, plant or resource
+// name typed in any of the game's languages is searched as the page's English name instead.
+var names=null;function norm(s){return String(s).normalize('NFKC').toLowerCase().trim()}
+function toEnglish(t){if(!names)return t;var n=norm(t);if(!n)return t;var hit=names.find(function(x){return x[0]===n});if(!hit&&/[^\\u0000-\\u024f\\u0400-\\u04ff\\s]/.test(n))hit=names.filter(function(x){return x[0].indexOf(n)>=0}).sort(function(a,b){return a[0].length-b[0].length})[0];return hit?hit[1]:t}</script>`;
 }
 
 export async function writeSearchIndex(root){
