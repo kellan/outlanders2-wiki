@@ -353,6 +353,126 @@
       "spoiler": false
     },
     {
+      "type": "names",
+      "id": "",
+      "name": "Game names in other languages",
+      "category": "Reference",
+      "path": "names/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "de-DE",
+      "name": "Names in German · Deutsch",
+      "category": "Reference",
+      "path": "names/de/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "es-ES",
+      "name": "Names in Spanish · Español",
+      "category": "Reference",
+      "path": "names/es/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "fr-FR",
+      "name": "Names in French · Français",
+      "category": "Reference",
+      "path": "names/fr/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "fr-CA",
+      "name": "Names in Canadian French · Français (Canada)",
+      "category": "Reference",
+      "path": "names/fr-ca/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "it-IT",
+      "name": "Names in Italian · Italiano",
+      "category": "Reference",
+      "path": "names/it/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "nl-NL",
+      "name": "Names in Dutch · Nederlands",
+      "category": "Reference",
+      "path": "names/nl/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "pt-PT",
+      "name": "Names in Portuguese · Português",
+      "category": "Reference",
+      "path": "names/pt-pt/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "tr-TR",
+      "name": "Names in Turkish · Türkçe",
+      "category": "Reference",
+      "path": "names/tr/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "ru-RU",
+      "name": "Names in Russian · Русский",
+      "category": "Reference",
+      "path": "names/ru/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "ar",
+      "name": "Names in Arabic · العربية",
+      "category": "Reference",
+      "path": "names/ar/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "ja-JP",
+      "name": "Names in Japanese · 日本語",
+      "category": "Reference",
+      "path": "names/ja/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "ko-KR",
+      "name": "Names in Korean · 한국어",
+      "category": "Reference",
+      "path": "names/ko/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "zh-Hans",
+      "name": "Names in Simplified Chinese · 简体中文",
+      "category": "Reference",
+      "path": "names/zh-hans/",
+      "spoiler": false
+    },
+    {
+      "type": "names",
+      "id": "zh-Hant",
+      "name": "Names in Traditional Chinese · 繁體中文",
+      "category": "Reference",
+      "path": "names/zh-hant/",
+      "spoiler": false
+    },
+    {
       "type": "challenges",
       "id": "original",
       "name": "Original challenges",
@@ -13222,6 +13342,21 @@
     "christmas/",
     "achievements/",
     "houses/",
+    "names/",
+    "names/de/",
+    "names/es/",
+    "names/fr/",
+    "names/fr-ca/",
+    "names/it/",
+    "names/nl/",
+    "names/pt-pt/",
+    "names/tr/",
+    "names/ru/",
+    "names/ar/",
+    "names/ja/",
+    "names/ko/",
+    "names/zh-hans/",
+    "names/zh-hant/",
     "challenges/original/",
     "challenges/redux/",
     "challenges/bounty/",

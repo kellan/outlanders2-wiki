@@ -5,73 +5,87 @@
     {
       "code": "de-DE",
       "lang": "de",
-      "label": "Deutsch"
+      "label": "Deutsch",
+      "english": "German"
     },
     {
       "code": "es-ES",
       "lang": "es",
-      "label": "Español"
+      "label": "Español",
+      "english": "Spanish"
     },
     {
       "code": "fr-FR",
       "lang": "fr",
-      "label": "Français"
+      "label": "Français",
+      "english": "French"
     },
     {
       "code": "fr-CA",
       "lang": "fr-CA",
-      "label": "Français (Canada)"
+      "label": "Français (Canada)",
+      "english": "Canadian French"
     },
     {
       "code": "it-IT",
       "lang": "it",
-      "label": "Italiano"
+      "label": "Italiano",
+      "english": "Italian"
     },
     {
       "code": "nl-NL",
       "lang": "nl",
-      "label": "Nederlands"
+      "label": "Nederlands",
+      "english": "Dutch"
     },
     {
       "code": "pt-PT",
       "lang": "pt-PT",
-      "label": "Português"
+      "label": "Português",
+      "english": "Portuguese"
     },
     {
       "code": "tr-TR",
       "lang": "tr",
-      "label": "Türkçe"
+      "label": "Türkçe",
+      "english": "Turkish"
     },
     {
       "code": "ru-RU",
       "lang": "ru",
-      "label": "Русский"
+      "label": "Русский",
+      "english": "Russian"
     },
     {
       "code": "ar",
       "lang": "ar",
       "label": "العربية",
+      "english": "Arabic",
       "dir": "rtl"
     },
     {
       "code": "ja-JP",
       "lang": "ja",
-      "label": "日本語"
+      "label": "日本語",
+      "english": "Japanese"
     },
     {
       "code": "ko-KR",
       "lang": "ko",
-      "label": "한국어"
+      "label": "한국어",
+      "english": "Korean"
     },
     {
       "code": "zh-Hans",
       "lang": "zh-Hans",
-      "label": "简体中文"
+      "label": "简体中文",
+      "english": "Simplified Chinese"
     },
     {
       "code": "zh-Hant",
       "lang": "zh-Hant",
-      "label": "繁體中文"
+      "label": "繁體中文",
+      "english": "Traditional Chinese"
     }
   ],
   "names": {
