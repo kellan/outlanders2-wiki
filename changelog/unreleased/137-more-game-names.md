@@ -1,0 +1,1 @@
+The **language picker** now also translates biome, leader and need names, packaged level names and the Redux challenges of those levels, and plural forms such as "Winter Cabins" or "loaves of Bread", all in the game's own wording. [#137]

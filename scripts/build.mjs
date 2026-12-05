@@ -27,8 +27,10 @@ fs.writeFileSync(root+'pages.json',JSON.stringify({canonical_pages:h.pages,paths
 
 fs.writeFileSync(root+'.nojekyll','');
 // Language picker data (page.js fetches it only when a reader picks a language): the game's names, and which page each belongs to.
-{const N=JSON.parse(fs.readFileSync(project+'content/reference/names.json','utf8')),vm=await import('node:vm'),B=vm.runInContext('B',h.ctx),R=vm.runInContext('R',h.ctx),paths={};
- for(const [route,rec] of Object.entries(h.lookup)){const o=['buildings','plants'].includes(rec.type)?B[rec.id]:rec.type==='resources'?R[rec.id]:null;if(o&&N.names[o.localization_key])paths[route]=o.localization_key}
+// Pages behind the spoiler gate are left out, so their names never reach the file.
+{const N=JSON.parse(fs.readFileSync(project+'content/reference/names.json','utf8')),spoiler=new Set(h.pages.filter(p=>p.spoiler).map(p=>p.type+'/'+p.id)),paths={};
+ for(const [route,rec] of Object.entries(h.lookup)){const k=N.objects[rec.type+'/'+rec.id];if(k&&N.names[k]&&!spoiler.has(rec.type+'/'+rec.id))paths[route]=k}
+ N.names=Object.fromEntries(Object.entries(N.names).filter(([k])=>Object.values(paths).includes(k)));
  fs.writeFileSync(root+'lang.json',JSON.stringify({languages:N.languages,paths,names:N.names}));console.log(`Wrote lang.json (${Object.keys(paths).length} pages with game names).`)}
 
 for(const name of ['LICENSE','THIRD_PARTY_NOTICES.md'])fs.copyFileSync(project+name,root+(name==='LICENSE'?'LICENSE.txt':'THIRD_PARTY_NOTICES.txt'));
