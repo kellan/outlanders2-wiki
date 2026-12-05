@@ -29,3 +29,20 @@ var until=' <span class="objective-note">'+(now.n.slice(-now.t.length)===now.t?'
 var home=document.getElementById('home-today');if(home){var hm=home.querySelector('.cc-main'),hn=home.querySelector('.cc-next a');if(hm)hm.innerHTML=link(now)+until+DAY[wd(end)].slice(0,3)+' '+short(end)+'</span>';if(hn&&up[0]&&home.querySelector('.cc-next').textContent.indexOf('Next:')===0)home.querySelector('.cc-next').innerHTML='Next: '+link(up[0].c)+(up[0].c.n.slice(-up[0].c.t.length)===up[0].c.t?'':' ('+esc(up[0].c.t)+')')+' · '+home.querySelector('.cc-next').lastElementChild.outerHTML}
 var box=document.getElementById('today-challenge');if(box){var m=box.querySelector('.today-main');if(m)m.innerHTML=link(now)+until+'on '+DAY[wd(end)]+' '+short(end)+'</span>';var smalls=box.querySelectorAll('p.small');if(smalls[0])smalls[0].innerHTML='Coming up, each from 18:00 UTC: '+up.map(function(u){return DAY[wd(u.n)].slice(0,3)+' '+short(u.n)+': '+link(u.c)+' ('+esc(u.c.t)+')'}).join(' · ')}
 })();
+
+// Language picker: shows building, plant and resource names as the game shows them in the chosen language.
+// lang.json (written by the build) is fetched only once a language is picked; English needs nothing.
+(function(){var s=document.getElementById('lang-pick'),me=document.querySelector('script[src*="page.js"]');if(!s||!me||!window.fetch||!document.createTreeWalker)return;
+var base=new URL('.',me.src),data=null,cur='';try{cur=localStorage.getItem('o2-lang')||''}catch(e){}
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function pathOf(href){try{var u=new URL(href,location.href);if(u.origin!==base.origin||u.pathname.indexOf(base.pathname)!==0)return null;return decodeURIComponent(u.pathname.slice(base.pathname.length))}catch(e){return null}}
+// Matches the bare name or a counted one ("9 Clay"), and changes only the name.
+function swapText(el,from,to){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,t;while((n=w.nextNode())){t=n.nodeValue.trim();if(t===from||t.slice(-from.length-1)===' '+from&&/^[\d.,×x+ ]+$/.test(t.slice(0,-from.length-1))){var i=n.nodeValue.lastIndexOf(from);n.nodeValue=n.nodeValue.slice(0,i)+to+n.nodeValue.slice(i+from.length);return true}}return false}
+function roots(){return ['#content','#nav'].map(function(q){return document.querySelector(q)}).filter(Boolean)}
+function reset(){roots().forEach(function(r){r.querySelectorAll('[data-lang-added]').forEach(function(e){e.remove()});r.querySelectorAll('[data-loc]').forEach(function(e){swapText(e,e.dataset.loc,e.dataset.en);e.removeAttribute('lang');delete e.dataset.loc;delete e.dataset.en})})}
+function apply(){reset();if(!data||!cur)return;var L=data.languages.filter(function(l){return l.code===cur})[0];if(!L)return;var here=data.paths[pathOf(location.href)];
+ function swap(el,key){var row=data.names[key],to=row&&row[L.code];if(!to||!row.en||to===row.en||!swapText(el,row.en,to))return false;el.dataset.en=row.en;el.dataset.loc=to;el.lang=L.lang;return true}
+ roots().forEach(function(r){r.querySelectorAll('a[href]').forEach(function(a){var k=data.paths[pathOf(a.getAttribute('href'))];if(k)swap(a,k)});if(here)r.querySelectorAll('h1,.infobox-title,.crumbs>span:last-child').forEach(function(h){if(swap(h,here)&&h.tagName==='H1')h.insertAdjacentHTML('afterend','<p class="en-name" data-lang-added>'+esc(data.names[here].en)+'</p>')})})}
+function load(){if(data||!cur)return Promise.resolve();return fetch(new URL('lang.json',base)).then(function(r){return r.json()}).then(function(d){data=d})}
+s.value=cur;if(s.value!==cur)cur='';s.addEventListener('change',function(){cur=s.value;try{cur?localStorage.setItem('o2-lang',cur):localStorage.removeItem('o2-lang')}catch(e){}load().then(apply,function(){})});
+if(cur)load().then(apply,function(){});})();

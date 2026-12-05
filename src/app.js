@@ -317,7 +317,8 @@ function scenarioBacklinks(b){const maps=W.levels.filter(l=>l.scenario?.buildabl
 // otherwise the game builds the line from the WinConditions templates, with the verb an object picks (Bake, Brew, Drink…)
 // and its name forms ("bowls of Stew"). Bounty goals use the UI.Leaderboard.Resource templates.
 const OT=()=>(fullWorld||W).objective_text||{templates:{},objects:{},concerns:{}};
-function otherNames(key){const row=key&&NM?.names?.[key];if(!row)return '';const items=NM.languages.filter(l=>row[l.code]).map(l=>`<div><dt lang="${l.lang}">${esc(l.label)}</dt><dd lang="${l.lang}"${l.dir?` dir="${l.dir}"`:''}>${esc(row[l.code])}</dd></div>`).join('');return items?`<section class="rule-section"><h2>Names in other languages</h2><dl class="lang-names">${items}</dl></section>`:''}
+// Game names in other languages: invisible to readers, but indexed so search finds a page by any of them.
+function otherNames(key){const row=key&&NM?.names?.[key];if(!row)return '';const all=NM.languages.map(l=>row[l.code]).filter(Boolean);return all.length?`<span class="lang-index" data-pagefind-index-attrs="data-names" data-names="${esc(all.join(' · '))}"></span>`:''}
 function gameName(key,plural){const x=OT().objects[key];if(!x)return null;return plural?x.with_icon_plural||x.name_plural||x.name:x.name}
 function objectLink(ref,text){if(!ref)return esc(text||'');const b=B[ref.gameobject_id]||(ref.localization_key?Bkey[ref.localization_key]:null),r=Rkey[ref.localization_key];const label=esc(text||b?.name||r?.name||ref.name||'');return b?`<a href="${url('buildings',b.gameobject_id)}">${label}</a>`:r?`<a href="${url('resources',r.id)}">${label}</a>`:label}
 function refName(ref,plural){return gameName(ref?.localization_key,plural)||(B[ref?.gameobject_id]||Bkey[ref?.localization_key]||Rkey[ref?.localization_key])?.name||(ref?.name||'').replace(/([a-z])([A-Z])/g,'$1 $2')}

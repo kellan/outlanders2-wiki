@@ -3,7 +3,7 @@ compileContent();
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';import {harness,root} from './render-harness.mjs';
 const project=fileURLToPath(new URL('../',import.meta.url));// Version stamp on the stylesheet and page script, so phones fetch the new copy after a deploy instead of a cached old one.
 const stamp=f=>(new Uint32Array([[...fs.readFileSync(project+'src/'+f,'utf8')].reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619)>>>0,2166136261)]))[0].toString(36);
-const template=fs.readFileSync(project+'src/template.html','utf8').replace('href="./style.css"',`href="./style.css?v=${stamp('style.css')}"`).replace('src="./page.js"',`src="./page.js?v=${stamp('page.js')}"`);
+const template=fs.readFileSync(project+'src/template.html','utf8').replace('href="./style.css"',`href="./style.css?v=${stamp('style.css')}"`).replace('src="./page.js"',`src="./page.js?v=${stamp('page.js')}"`).replace('<option value="">English</option>','<option value="">English</option>'+JSON.parse(fs.readFileSync(project+'content/reference/names.json','utf8')).languages.map(l=>`<option value="${l.code}" lang="${l.lang}">${l.label}</option>`).join(''));
 // Source assets (game icons, evidence screenshots) live in assets/ and are copied into the generated site. dist/ itself is not committed.
 for(const name of fs.readdirSync(project+'assets'))fs.cpSync(project+'assets/'+name,root+name,{recursive:true});
 const h=await harness();const manifests=[];
@@ -26,5 +26,9 @@ fs.rmSync(root+'pagefind',{recursive:true,force:true});console.log(`Search index
 fs.writeFileSync(root+'pages.json',JSON.stringify({canonical_pages:h.pages,paths:manifests},null,2));console.log(`Built ${h.pages.length} canonical pages and ${manifests.length-h.pages.length} aliases. Clean paths, static HTML, relative assets.`);
 
 fs.writeFileSync(root+'.nojekyll','');
+// Language picker data (page.js fetches it only when a reader picks a language): the game's names, and which page each belongs to.
+{const N=JSON.parse(fs.readFileSync(project+'content/reference/names.json','utf8')),vm=await import('node:vm'),B=vm.runInContext('B',h.ctx),R=vm.runInContext('R',h.ctx),paths={};
+ for(const [route,rec] of Object.entries(h.lookup)){const o=['buildings','plants'].includes(rec.type)?B[rec.id]:rec.type==='resources'?R[rec.id]:null;if(o&&N.names[o.localization_key])paths[route]=o.localization_key}
+ fs.writeFileSync(root+'lang.json',JSON.stringify({languages:N.languages,paths,names:N.names}));console.log(`Wrote lang.json (${Object.keys(paths).length} pages with game names).`)}
 
 for(const name of ['LICENSE','THIRD_PARTY_NOTICES.md'])fs.copyFileSync(project+name,root+(name==='LICENSE'?'LICENSE.txt':'THIRD_PARTY_NOTICES.txt'));

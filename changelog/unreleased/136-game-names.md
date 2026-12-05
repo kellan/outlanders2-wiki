@@ -1,1 +1,1 @@
-Building, plant and resource pages now list their **names in the game's 13 other languages**, as the game shows them. Search finds a page by any of those names, so typing Bäckerei or パン屋 brings up the Bakery. [#136]
+A **language picker** at the top of every page shows building, plant and resource names as the game shows them in its 13 other languages, with the English name under the page title. Search finds a page by any of those names, so typing Bäckerei or パン屋 brings up the Bakery. [#136]
