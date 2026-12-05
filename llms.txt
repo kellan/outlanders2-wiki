@@ -31,6 +31,7 @@ The complete datasets behind the pages, as JSON:
 - [biomes.json](https://outlanders2wiki.com/data/biomes.json)
 - [decoded-mechanics.json](https://outlanders2wiki.com/data/decoded-mechanics.json)
 - [manifest.json](https://outlanders2wiki.com/data/manifest.json)
+- [names.json](https://outlanders2wiki.com/data/names.json)
 - [research-findings.json](https://outlanders2wiki.com/data/research-findings.json)
 - [rules.json](https://outlanders2wiki.com/data/rules.json)
 - [scenarios.json](https://outlanders2wiki.com/data/scenarios.json)
