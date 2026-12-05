@@ -29,9 +29,11 @@ function crumbs(content,site){const m=content.match(/<div class="crumbs">([\s\S]
 
 function image(content,site,canonical){const m=content.match(/<div class="detail-icon">[\s\S]*?<img[^>]+src="([^"]+)"/)||content.match(/<img class="[^"]*detail-(?:portrait|landscape)[^"]*"[^>]+src="([^"]+)"/);return new URL(m?m[1]:DEFAULT_IMAGE,m&&!m[1].startsWith('/')?canonical:site+'/').href}
 
-export function headTags({site,route,canonicalRoute,title,content,description,isAlias,research}){
+export function headTags({site,route,canonicalRoute,title,content,description,isAlias,research,subject}){
  const canonical=site+'/'+canonicalRoute,img=image(content,site,canonical),bc=crumbs(content,site);
- const graph=[{'@type':'WebSite','@id':site+'/#website',name:SITE_NAME,url:site+'/',inLanguage:'en',about:GAME},{'@type':route?'WebPage':'WebSite','@id':canonical+'#page',url:canonical,name:title,description,isPartOf:{'@id':site+'/#website'},about:GAME,inLanguage:'en',...(bc.length?{breadcrumb:{'@id':canonical+'#breadcrumb'}}:{})}];
+ const graph=[{'@type':'WebSite','@id':site+'/#website',name:SITE_NAME,url:site+'/',inLanguage:'en',about:GAME},{'@type':route?'WebPage':'WebSite','@id':canonical+'#page',url:canonical,name:title,description,isPartOf:{'@id':site+'/#website'},about:GAME,inLanguage:'en',...(bc.length?{breadcrumb:{'@id':canonical+'#breadcrumb'}}:{}),...(subject?{mainEntity:{'@id':canonical+'#subject'}}:{})}];
+ // The page's subject under the game's own names in its other languages (alternateName).
+ if(subject)graph.push({'@type':'Thing','@id':canonical+'#subject',name:subject.name,alternateName:subject.alternateName,url:canonical});
  if(bc.length)graph.push({'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:bc.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.name,...(c.url?{item:c.url}:{})}))});
  return [`<link rel="canonical" href="${attr(canonical)}">`,isAlias||research?'<meta name="robots" content="noindex, follow">':'',
   `<meta property="og:site_name" content="${SITE_NAME}">`,`<meta property="og:type" content="${route?'article':'website'}">`,`<meta property="og:title" content="${attr(title)}">`,`<meta property="og:description" content="${attr(description)}">`,`<meta property="og:url" content="${attr(canonical)}">`,`<meta property="og:image" content="${attr(img)}">`,
@@ -39,8 +41,8 @@ export function headTags({site,route,canonicalRoute,title,content,description,is
   `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c')}</script>`].filter(Boolean).join('');
 }
 
-const SECTIONS=[['','Wiki home'],['buildings','Buildings'],['plants','Plants'],['resources','Resources'],['food','Food'],['production-chains','Production chains'],['mechanics','Mechanics'],['levels','Campaigns & levels'],['challenges','Challenges'],['tournament','Tournament Mode'],['biomes','Biomes'],['heroes','Leaders'],['index','All-pages A–Z index'],['changelog','Changelog'],['about','Sources & artwork']];
-const TYPE_TITLES={buildings:'Buildings',plants:'Plants',resources:'Resources',chains:'Production chains',levels:'Levels',campaigns:'Campaigns',challenges:'Challenge types',heroes:'Leaders',biomes:'Biomes'};
+const SECTIONS=[['','Wiki home'],['buildings','Buildings'],['plants','Plants'],['resources','Resources'],['food','Food'],['production-chains','Production chains'],['mechanics','Mechanics'],['levels','Campaigns & levels'],['challenges','Challenges'],['tournament','Tournament Mode'],['biomes','Biomes'],['heroes','Leaders'],['names','Game names in other languages'],['index','All-pages A–Z index'],['changelog','Changelog'],['about','Sources & artwork']];
+const TYPE_TITLES={buildings:'Buildings',plants:'Plants',resources:'Resources',chains:'Production chains',levels:'Levels',campaigns:'Campaigns',challenges:'Challenge types',heroes:'Leaders',biomes:'Biomes',names:'Game names in other languages'};
 
 export function writeSiteFiles({root,site,pages,descriptions,notFoundHtml}){
  const canon=pages.filter(p=>!p.spoiler);
