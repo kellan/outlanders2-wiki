@@ -185,7 +185,6 @@ The complete datasets behind the pages, as JSON:
 - [Wood Statue](https://outlanders2wiki.com/buildings/wood-statue/): Finely carved statue by skilled outlander hands. Type: Structure or decoration. Cost: 5 Log. Placement: flat soil only. Recycle…
 - [Zen Garden](https://outlanders2wiki.com/buildings/zen-garden/): A minimalistic public enviroment where outlanders can meditate and raise their Wellness. Type: Structure or decoration. Cost: 6…
 - [Zen Garden](https://outlanders2wiki.com/buildings/zen-garden-105734/): A minimalistic public enviroment where outlanders can meditate and raise their Wellness. Type: Structure or decoration. Cost: 6…
-- [Beer Stand](https://outlanders2wiki.com/buildings/beer-stand/): Type: Level-specific building. Cost: 12 Plank. Workers: 3. Work hours: Standard hours 60% of the day. Placement: flat soil only…
 
 ## Resources
 
@@ -321,7 +320,6 @@ The complete datasets behind the pages, as JSON:
 - [Winery — production](https://outlanders2wiki.com/production-chains/winery/): How the Winery turns what it takes in into what it makes, step by step.
 - [Winter Cabin — production](https://outlanders2wiki.com/production-chains/winter-cabin/): How the Winter Cabin turns what it takes in into what it makes, step by step.
 - [Winter Pub — production](https://outlanders2wiki.com/production-chains/winter-pub/): How the Winter Pub turns what it takes in into what it makes, step by step.
-- [Beer Stand — production](https://outlanders2wiki.com/production-chains/beer-stand/): How the Beer Stand turns what it takes in into what it makes, step by step.
 
 ## Levels
 

@@ -2153,22 +2153,6 @@
       "spoiler": false
     },
     {
-      "type": "buildings",
-      "id": "35464",
-      "name": "Beer Stand",
-      "category": "Building",
-      "path": "buildings/beer-stand/",
-      "spoiler": false
-    },
-    {
-      "type": "chains",
-      "id": "35464",
-      "name": "Beer Stand — production",
-      "category": "Production chain",
-      "path": "production-chains/beer-stand/",
-      "spoiler": false
-    },
-    {
       "type": "resources",
       "id": "278743",
       "name": "Fondue",
@@ -7938,22 +7922,6 @@
     },
     {
       "type": "evidence",
-      "id": "buildings/35464",
-      "name": "Beer Stand — research",
-      "category": "Research",
-      "path": "verification/buildings/beer-stand/",
-      "spoiler": false
-    },
-    {
-      "type": "evidence",
-      "id": "chains/35464",
-      "name": "Beer Stand — production — research",
-      "category": "Research",
-      "path": "verification/production-chains/beer-stand/",
-      "spoiler": false
-    },
-    {
-      "type": "evidence",
       "id": "resources/277707",
       "name": "BakeryPeel — research",
       "category": "Research",
@@ -13599,8 +13567,6 @@
     "buildings/wood-statue/",
     "buildings/zen-garden/",
     "buildings/zen-garden-105734/",
-    "buildings/beer-stand/",
-    "production-chains/beer-stand/",
     "resources/bakerypeel/",
     "food/fondue/",
     "resources/hammer-rock/",
@@ -14506,8 +14472,6 @@
     "verification/buildings/wood-statue/",
     "verification/buildings/zen-garden/",
     "verification/buildings/zen-garden-105734/",
-    "verification/buildings/beer-stand/",
-    "verification/production-chains/beer-stand/",
     "verification/resources/bakerypeel/",
     "verification/food/fondue/",
     "verification/resources/hammer-rock/",
@@ -15242,8 +15206,6 @@
     "production-chains/field-winter-pinetree/",
     "buildings/trading-outpost-75226/",
     "production-chains/trading-outpost-75226/",
-    "buildings/zbeer-stand/",
-    "production-chains/zbeer-stand/",
     "levels/too-hot-to-write-single08-c-desert/",
     "levels/cordial-work-environment-single08-l-cavecove/",
     "levels/frostbound-valley-single08-r-villagewinter/",
@@ -15442,7 +15404,6 @@
     "building/wood-statue/",
     "building/zen-garden/",
     "building/zen-garden-105734/",
-    "building/beer-stand/",
     "resources/fondue/",
     "resources/fondue-279217/",
     "resources/manchamanteles/",
