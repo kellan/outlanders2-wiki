@@ -6,8 +6,10 @@ Maintainer report (6 December 2026): the home page's Production chains box staye
 
 **Fix.** The build maps `chains/<id>` to the game names of `buildings/<id>`, leaving out a chain whose own page or building is behind the spoiler gate. 60 chain pages now have names (903 pages in all); every chain page heading equals its building's English name, so the heading swaps too, with the English name shown below it.
 
-**Still English.** Beer Stand: the game's tables have no `Building.BeerStand.Name` row, so there is nothing to show; its building page is English too. The Banner building is "Tournament Banner" in the game (`FastMode.Props.Banner`), a key family the names export does not read yet; left for now.
+**Beer Stand hidden.** The game's tables have no `Building.BeerStand.Name` row, so it had no name in any language. Its internal name is "zBeer Stand", one of the z-prefixed story buildings, and no level places it or offers it on a build list; PR 103 listed Anthology and Sold Out as asking for it, but their objectives are about drinking Beer, not the stand. On the maintainer's call (6 December 2026) its building and chain pages are now hidden like other unused records (`suppressedPages` in `src/app.js`), and it drops out of the directory, the home page and the level-specific list. Checks 103, 104 and `check-companion.mjs` no longer expect its page and now assert it is hidden.
 
-**Checked in a browser** in German: the home Production chains box (all but Beer Stand), the Bakery and Foresters' Hub chain pages.
+**Still English.** The Banner building is "Tournament Banner" in the game (`FastMode.Props.Banner`), a key family the names export does not read yet; left for now.
+
+**Checked in a browser** in German: the home Production chains box (every name swapped), the Bakery and Foresters' Hub chain pages.
 
 **Check:** `scripts/checks/140-chain-names.mjs`.
