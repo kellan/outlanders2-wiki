@@ -1,0 +1,1 @@
+The **language picker** now also translates production chain names, on the home page and wherever a chain is linked, and the heading of each chain page. The unused Beer Stand building, which has no name in the game, is no longer listed. [#140]
