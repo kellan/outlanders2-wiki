@@ -1,0 +1,1 @@
+Plant names on the home page, in biome **Map resources** tables and in level **Starting objects** tables now link to their plant pages, so the language picker shows them in the game's languages too. Trees that showed up under internal names (such as "BananaTree") now show their proper names. [#139]
