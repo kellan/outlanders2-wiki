@@ -32,7 +32,7 @@ fs.writeFileSync(root+'.nojekyll','');
 // Language picker data (page.js fetches it only when a reader picks a language): the game's names, and which page each belongs to.
 // Pages behind the spoiler gate are left out, so their names never reach the file.
 {const N=JSON.parse(fs.readFileSync(project+'content/reference/names.json','utf8')),spoiler=new Set(h.pages.filter(p=>p.spoiler).map(p=>p.type+'/'+p.id)),paths={};
- for(const [route,rec] of Object.entries(h.lookup)){const k=N.objects[rec.type+'/'+rec.id];if(k&&N.names[k]&&!spoiler.has(rec.type+'/'+rec.id))paths[route]=k}
+ for(const [route,rec] of Object.entries(h.lookup)){const obj=(rec.type==='chains'?'buildings':rec.type)+'/'+rec.id,k=N.objects[obj];if(k&&N.names[k]&&!spoiler.has(rec.type+'/'+rec.id)&&!spoiler.has(obj))paths[route]=k}/* a production chain page is its building's chain, under the same id */
  N.names=Object.fromEntries(Object.entries(N.names).filter(([k])=>Object.values(paths).includes(k)));
  fs.writeFileSync(root+'lang.json',JSON.stringify({languages:N.languages,paths,names:N.names}));console.log(`Wrote lang.json (${Object.keys(paths).length} pages with game names).`)}
 

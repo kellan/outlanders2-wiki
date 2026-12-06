@@ -222,7 +222,7 @@ console.log('PASS: research handoff integration.');
 // Readable recipes for step graphs with alternatives, fuel, containers and self-made starts (issue 47).
 {const strip=x=>x.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();const rec=p=>{const html=h.render('buildings/'+p+'/');const m=html.match(/<ul class="recipe-steps readable-recipes">[\s\S]*?<\/ul>/);return m?strip(m[0]):strip(html.slice(html.indexOf('<h2>Production</h2>'),html.indexOf('<h2>Production</h2>')+400))};
  assert.equal(rec('open-kitchen'),'3 Stew ← 2 × ( Veggie , Meat or Egg ) + 1/5 Stick (3 Plate reused)','open kitchen readable recipe');assert.equal(rec('winery'),'4 Wine ← 2 Fruit + 1 Bottle (4 WineGlassEmpty reused)','winery');assert.ok(rec('cheesery').startsWith('6 Cheese ← 1 Milk gathered from cows + 1/2 Stick'),'cheesery: '+rec('cheesery'));assert.ok(rec('trappers-hut').startsWith('2 Meat + 1 Animal Hide ← 1 HunterTrap (full) brought back by the workers'),'trappers');assert.ok(rec('clay-pit').startsWith('1 Clay ← nothing but time'),'clay pit');assert.ok(rec('porridge-cookhouse').includes('ingredients it grows or makes on the spot'),'porridge barley grown on the spot');
- assert.ok(rec('orchard').includes('Plants fruit trees and tends them'),'orchard non-producer');assert.ok(rec('warehouse').includes('for storage; nothing is produced'),'warehouse storage text');assert.ok(rec('zbeer-stand').includes('Serves Beer to visitors'),'beer stand');assert.ok(!h.render('buildings/open-kitchen/').includes('no single ratio applies'),'fallback text gone from the open kitchen');
+ assert.ok(rec('orchard').includes('Plants fruit trees and tends them'),'orchard non-producer');assert.ok(rec('warehouse').includes('for storage; nothing is produced'),'warehouse storage text');assert.ok(!h.render('buildings/open-kitchen/').includes('no single ratio applies'),'fallback text gone from the open kitchen');
  console.log('PASS: readable recipes from step graphs.');}
 // Stored graph recipes feed resource pages and level rollups (issue 47).
 {const strip=x=>x.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();const row=p=>strip((h.render(p).match(/Made from<\/dt><dd>[\s\S]*?<\/dd>/)||[''])[0]);
@@ -271,8 +271,8 @@ console.log('PASS: research handoff integration.');
  console.log('PASS: Trading Outpost trades are a choice, per biome, with base and test variants hidden.');}
 {const plants=h.render('plants/');assert.ok(!/>Base</.test(plants),'junk Base plant row hidden');assert.ok(!h.pages.some(p=>p.type==='buildings'&&String(p.id)==='92320'),'Base plant page hidden');
  for(const n of ['Cypress Tree','Willow Tree']){assert.ok(plants.includes('>'+n+'<'),n+' on the plants list (released with Oona, PR 120)');assert.ok(!h.render('spoilers/').includes(n),n+' off the spoilers page')}
- assert.equal(String(h.lookup['buildings/zbeer-stand/'].id),'35464','old Beer Stand URL resolves');assert.ok(h.render('buildings/beer-stand/').includes('<h1>Beer Stand</h1>'),'Beer Stand display name');
- console.log('PASS: junk Base plant hidden; update-32 Cypress and Willow trees (released with Oona); Beer Stand named.');}
+ for(const p of ['buildings/beer-stand/','buildings/zbeer-stand/','production-chains/beer-stand/','production-chains/zbeer-stand/'])assert.ok(!h.lookup[p],'Beer Stand hidden since PR 140: '+p);
+ console.log('PASS: junk Base plant hidden; update-32 Cypress and Willow trees (released with Oona); Beer Stand hidden.');}
 {const strip=s=>s.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');const sb=strip(h.render('sandbox/'));
  for(const t of ['Scarce 4 0 0 4 60 12','Average 7 2 0 9 135 27','Abundant 12 6 2 20 300 60','180 × 136','228 × 140','256 × 208','15 construction tiles','Drylands','Mesquite Tree','Hydration','Winter Pine Tree'])assert.ok(sb.includes(t),'sandbox page: '+t);
  assert.ok(h.render('mechanics/').includes('href="/sandbox/"'),'Sandbox listed on the mechanics hub');
