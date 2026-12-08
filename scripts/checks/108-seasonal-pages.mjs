@@ -26,8 +26,8 @@ assert.match(xmt,/Other maps with Christmas touches .*Holiday Shores Online chal
 assert.ok(!/Gift Shop|Mount Frosting|Snow Reign|Bundle Up! Story/.test(xmt.replace('Secret Gift Exchange','')),'Gift Shop (memorabilia) and snowman-only maps left out');
 assert.ok(!/Holiday style|Not seen in game/.test(hwt+xmt),'no unreleased tournament style');
 // Level pages link back, beside the biome.
-assert.match(strip(h.render('levels/Single_C_SnowValley/')),/Biome Winterlands Christmas event scene · Christmas Main objectives/);
-assert.match(strip(h.render('levels/Single06.1_L_Pumpkins/')),/Biome Spookylands · Halloween Main/);
+assert.match(strip(h.render('levels/Single_C_SnowValley/')),/Winterlands Christmas event scene · Christmas · 3 main objectives/);
+assert.match(strip(h.render('levels/Single06.1_L_Pumpkins/')),/Spookylands · Halloween · \d+ main objectives?/);
 // Linked from the home page.
 const home=h.render('');assert.ok(home.includes('/halloween/')&&home.includes('/christmas/'),'home links both pages');
 console.log('PASS: Halloween (19 maps) and Christmas (13 maps) collection pages, linked from the home page.');
