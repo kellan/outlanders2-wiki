@@ -188,24 +188,24 @@ The complete datasets behind the pages, as JSON:
 
 ## Resources
 
-- [Fondue](https://outlanders2wiki.com/food/fondue/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-279217/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Stew](https://outlanders2wiki.com/food/stew/): Type: Food. Satisfies: Food 1, Community 4 (at the Open Kitchen). Made from: 2 × (Veggie, Meat or Egg) + 1/5 Stick → 3 Stew (Plate…
+- [Fondue](https://outlanders2wiki.com/food/fondue/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-279217/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Stew](https://outlanders2wiki.com/food/stew/): Type: Food. Satisfies: Food 1, Community 4 (at the Open Kitchen). Made from: 2 × (Veggie, Meat or Egg) + 1/5 Stick → 3 Stew (containers…
 - [Manchamanteles](https://outlanders2wiki.com/food/manchamanteles/): Type: Food. Satisfies: Food 1, Fun 4 (at the Desert Cookhouse). Made from: 1 Fruit + 1 Veggie + 1/5 Stick → 3 Manchamanteles…
 - [Stew](https://outlanders2wiki.com/resources/stew/)
 - [Barley Porridge](https://outlanders2wiki.com/food/barley-porridge/): Type: Food. Satisfies: Food 2, Community 1 (at the Porridge Cookhouse).
-- [Stew](https://outlanders2wiki.com/food/stew-279353/): Type: Food. Satisfies: Food 1. Made from: 2 × (Veggie, Meat or Egg) + 1/5 Stick → 3 Stew (Plate reused) at the Open Kitchen.
+- [Stew](https://outlanders2wiki.com/food/stew-279353/): Type: Food. Satisfies: Food 1. Made from: 2 × (Veggie, Meat or Egg) + 1/5 Stick → 3 Stew (containers come back for reuse) at the Open…
 - [Water](https://outlanders2wiki.com/resources/water/): Type: Resource. Satisfies: Hydration 1. Made from: nothing but time (made on the spot) → 2 Water at the Well. Produced by: Well.
 - [Brick](https://outlanders2wiki.com/resources/brick/): Type: Resource. Made from: 1 Stick + 8 Clay → 8 Brick at the Brickyard. Produced by: Brickyard. Used by: Advanced Warehouse.
-- [Fondue](https://outlanders2wiki.com/food/fondue-284810/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-284810/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
 - [Stick](https://outlanders2wiki.com/resources/stick/): Type: Resource. Made from: 1 Log for every 4 Stick at the Firewood Yard. Produced by: Firewood Yard.
 - [Stick](https://outlanders2wiki.com/resources/stick-284895/): Type: Resource. Made from: 1 Log for every 4 Stick at the Firewood Yard. Produced by: Firewood Yard. Used by: Firewood Yard.
-- [Fondue](https://outlanders2wiki.com/food/fondue-285149/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Wine](https://outlanders2wiki.com/resources/wine/): Type: Resource. Satisfies: Fun 6, Wellness 1. Consumed by: Adults only. Made from: 2 Fruit + 1 Bottle → 4 Wine (WineGlassEmpty reused)…
-- [Mead](https://outlanders2wiki.com/resources/mead/): Type: Resource. Satisfies: Fun 4, Community 4. Consumed by: Adults only. Made from: 1/4 Stick + 1/4 Honey → 1 Mead (Empty Mead reused)…
-- [Beer](https://outlanders2wiki.com/resources/beer/): Type: Resource. Satisfies: Fun 4, Community 1. Consumed by: Adults only. Made from: 1 Wheat + 1 Stick → 5 Beer (BeerEmpty reused) at…
+- [Fondue](https://outlanders2wiki.com/food/fondue-285149/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Wine](https://outlanders2wiki.com/resources/wine/): Type: Resource. Satisfies: Fun 6, Wellness 1. Consumed by: Adults only. Made from: 2 Fruit + 1 Bottle → 4 Wine (containers come back…
+- [Mead](https://outlanders2wiki.com/resources/mead/): Type: Resource. Satisfies: Fun 4, Community 4. Consumed by: Adults only. Made from: 1/4 Stick + 1/4 Honey → 1 Mead (containers come…
+- [Beer](https://outlanders2wiki.com/resources/beer/): Type: Resource. Satisfies: Fun 4, Community 1. Consumed by: Adults only. Made from: 1 Wheat + 1 Stick → 5 Beer (containers come back…
 - [Newspaper](https://outlanders2wiki.com/resources/newspaper/): Type: Resource. Satisfies: Fun 1, Community 6. Made from: 2 Paper → 6 Newspaper at the Press. Produced by: Press.
-- [Wheatshine](https://outlanders2wiki.com/resources/wheatshine/): Type: Resource. Satisfies: Fun 4, Heat 4. Consumed by: Adults only. Made from: 1 Stick + 1 Wheat → 4 Wheatshine (Empty House…
+- [Wheatshine](https://outlanders2wiki.com/resources/wheatshine/): Type: Resource. Satisfies: Fun 4, Heat 4. Consumed by: Adults only. Made from: 1 Stick + 1 Wheat → 4 Wheatshine (containers come…
 - [Ice Pop](https://outlanders2wiki.com/resources/ice-pop/): Type: Resource. Satisfies: Cooling 6. Made from: 2 Fruit → 4 Ice Pop at the Ice Pop Stand. Produced by: Ice Pop Stand.
 - [Dried Meat](https://outlanders2wiki.com/food/dried-meat/): Type: Food. Satisfies: Food 2. Made from: 1 Meat → 2 Dried Meat at the Dried Meat Shop. Produced by: Dried Meat Shop.
 - [Nopalito](https://outlanders2wiki.com/resources/nopalito/): Type: Resource. Satisfies: Hydration 4. Made from: 1 Nopalito (from the map) → 1 Nopalito at the Nopalero's Hut 1 Nopalito (from…
@@ -213,15 +213,15 @@ The complete datasets behind the pages, as JSON:
 - [Egg](https://outlanders2wiki.com/resources/egg-286359/): Type: Resource. Made from: 1 Egg → 1 Egg at the Chicken Coop. Used by: Chicken Coop.
 - [Smoothie](https://outlanders2wiki.com/resources/smoothie/): Type: Resource. Satisfies: Wellness 4. Made from: 2 Fruit → 4 Smoothie at the Smoothie Stand. Produced by: Smoothie Stand.
 - [Flour](https://outlanders2wiki.com/resources/flour/): Type: Resource. Made from: 1 Wheat at the Windmill. Produced by: Windmill. Used by: Bakery, Cookie Shop, Gingerbread Man Shop.
-- [Fondue](https://outlanders2wiki.com/food/fondue-287118/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-288580/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-290524/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-287118/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-288580/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-290524/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
 - [Clay](https://outlanders2wiki.com/resources/clay/): Type: Resource. Made from: nothing but time (made on the spot) → 1 Clay at the Clay Pit. Produced by: Clay Pit. Used by: Advanced…
 - [Honey](https://outlanders2wiki.com/resources/honey/): Type: Resource. Satisfies: Wellness 4. Made from: nothing but time (made on the spot) → 1 Honey at the Beehive. Produced by: Beehive…
 - [Stone](https://outlanders2wiki.com/resources/stone/): Type: Resource. Made from: 1 Stone (from the map) → 1 Stone at the Quarry 6 Log → 4 Stone at the Stone Mine. Produced by: Quarry…
-- [Fondue](https://outlanders2wiki.com/food/fondue-294702/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-295643/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-296315/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-294702/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-295643/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-296315/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
 - [Ukulele](https://outlanders2wiki.com/resources/ukulele/): Type: Resource. Satisfies: Community (stated, amount unknown). Gear effect: raises base Community (stored value 79; how it applies…
 - [Coat](https://outlanders2wiki.com/resources/coat/): Type: Resource. Satisfies: Heat (stated, amount unknown). Gear effect: raises base Heat (stored value 129; how it applies is…
 - [Boots](https://outlanders2wiki.com/resources/boots/): Type: Resource. Gear effect: walk speed ×1.4, ×1.2 on roads · adults only. Made from: 2 Animal Hide + 1 Log → 1 Boots at the…
@@ -230,33 +230,33 @@ The complete datasets behind the pages, as JSON:
 - [Book](https://outlanders2wiki.com/resources/book/): Type: Resource. Satisfies: Fun (stated, amount unknown). Gear effect: raises base Fun (stored value 79; how it applies is unverified).
 - [Canteen](https://outlanders2wiki.com/resources/canteen/): Type: Resource. Satisfies: Cooling (stated, amount unknown). Gear effect: raises base Cooling (stored value 79; how it applies is…
 - [Pendant](https://outlanders2wiki.com/resources/pendant/): Type: Resource. Satisfies: Wellness (stated, amount unknown). Gear effect: raises base Wellness (stored value 79; how it applies is…
-- [Fondue](https://outlanders2wiki.com/food/fondue-303210/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-303802/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-303210/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-303802/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
 - [Animal Hide](https://outlanders2wiki.com/resources/animal-hide/): Type: Resource.
 - [Meat](https://outlanders2wiki.com/resources/meat/): Type: Resource.
-- [Fondue](https://outlanders2wiki.com/food/fondue-304504/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-305506/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-304504/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-305506/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
 - [Plank](https://outlanders2wiki.com/resources/plank/): Type: Resource. Made from: 1 Log at the Sawmill. Produced by: Sawmill. Used by: Advanced Warehouse.
 - [Bottle](https://outlanders2wiki.com/resources/bottle/): Type: Resource. Made from: 1 Glass Pane + 2 Stick → 1 Bottle at the Bottle Factory. Produced by: Bottle Factory. Used by: Winery.
 - [Paper](https://outlanders2wiki.com/resources/paper/): Type: Resource. Made from: 1 Log → 1 Paper at the Paper Mill. Produced by: Paper Mill. Used by: Book Workshop, Press.
 - [Glass Pane](https://outlanders2wiki.com/resources/glass-pane/): Type: Resource. Made from: 2 Wheat at the Trading Outpost (Evergreen, Spookylands) 1.333 Animal Hide at the Trading Outpost…
 - [Log](https://outlanders2wiki.com/resources/log/): Type: Resource. Made from: 1 Log (from the map) → 1 Log at the Lumberjacks' Base 1 Log (from the map) → 1 Log at the Foresters' Hub.
-- [Fondue](https://outlanders2wiki.com/food/fondue-309486/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-310332/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-310740/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-312275/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-309486/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-310332/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-310740/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-312275/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
 - [Reed Bunch](https://outlanders2wiki.com/resources/reed-bunch/): Type: Resource. Made from: 1 Reed Bunch (from the map) → 1 Reed Bunch at the Reed Harvester. Produced by: Reed Harvester. Used…
-- [Fondue](https://outlanders2wiki.com/food/fondue-314863/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
-- [Fondue](https://outlanders2wiki.com/food/fondue-318457/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-314863/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-318457/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
 - [Bread](https://outlanders2wiki.com/food/bread/): Type: Food. Satisfies: Food 2. Made from: 1 Flour + 1 Stick → 8 Bread at the Bakery. Produced by: Bakery.
 - [Concoction](https://outlanders2wiki.com/resources/concoction/): Type: Resource. Satisfies: Wellness 4. Made from: 1 Clay, 1 Stick for every 5 Concoction, 1 Mushroom for every 3 Concoction at…
 - [Stroganoff](https://outlanders2wiki.com/food/stroganoff/): Type: Food. Satisfies: Food 2. Made from: 1 Stick + 1 Meat + 1 Mushroom → 4 Stroganoff at the Stroganoff Cookhouse. Produced by…
-- [Fondue](https://outlanders2wiki.com/food/fondue-319679/): Type: Food. Satisfies: Food 2, Fun 4 (at the Fondue Bar). Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate…
+- [Fondue](https://outlanders2wiki.com/food/fondue-319679/): Type: Food. Satisfies: Food 2, Fun 4 (at the Fondue Bar). Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back…
 - [Cookie](https://outlanders2wiki.com/food/cookie/): Type: Food. Satisfies: Food 1, Fun 4. Made from: 1 Flour + 2 Egg + 1 Stick → 8 Cookie at the Cookie Shop. Produced by: Cookie Shop.
 - [Cheese](https://outlanders2wiki.com/food/cheese/): Type: Food. Satisfies: Food 3. Made from: 1 Milk (from the map) + 1/2 Stick → 6 Cheese at the Cheesery. Produced by: Cheesery. Used…
 - [Gingerbread Man](https://outlanders2wiki.com/food/gingerbread-man/): Type: Food. Satisfies: Food 1, Fun 4. Made from: 1 Flour for every 8 Gingerbread Man, 1 Egg for every 4 Gingerbread Man, 1…
 - [Mushroom](https://outlanders2wiki.com/resources/mushroom/): Type: Resource. Used by: Concoction Shop, Stroganoff Cookhouse.
-- [Fondue](https://outlanders2wiki.com/food/fondue-320491/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (Fondue Empty Plate reused) at the Fondue Bar.
+- [Fondue](https://outlanders2wiki.com/food/fondue-320491/): Type: Food. Satisfies: Food 2. Made from: 1 Cheese + 1 Stick + 2 Veggie → 5 Fondue (containers come back for reuse) at the Fondue Bar.
 - [Wheat](https://outlanders2wiki.com/resources/wheat/): Type: Resource. Made from: 1 Glass Pane for every 1.125 Wheat at the Trading Outpost (Tropiclands) 1 Animal Hide for every 1.125 Wheat…
 
 ## Production chains
