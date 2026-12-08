@@ -1,7 +1,7 @@
 // PR 122: version 32 (build 257) data: Willow-only mushrooms, burrows, reworked Stroganoff, Wetlands and shared base lists, shallow marshes, Update 32 history.
 import assert from 'node:assert/strict';import {harness} from '../render-harness.mjs';
 const h=await harness(),strip=s=>s.replace(/<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ').replace(/&#39;/g,"'").replace(/\s+/g,' ');
-assert.match(strip(h.render('buildings/stroganoff-cookhouse/')),/Game data v32 · build 257/);
+assert.match(strip(h.render('about/')),/version 32, build 257/);
 const apple=strip(h.render('plants/apple-tree/'));assert.ok(!/Mushroom|a Stick every/.test(apple.slice(0,apple.indexOf('Planted by'))),'apple tree: no mushrooms, no sticks (inactive spawners)');
 assert.match(strip(h.render('plants/cypress-tree/')),/a coypu burrow every 6–10 days, at most 1 at a time, for the Swamp Trappers' Hut to trap\. The tree can’t be felled while its burrow is being trapped/);
 assert.match(strip(h.render('plants/winter-pine-tree/')),/a rabbit burrow every 6–10 days/);

@@ -15,7 +15,7 @@ assert.ok(noImg(dist('biomes/evergreen/index.html')).includes('href="../../plant
 assert.ok(noImg(dist('biomes/winterlands/index.html')).includes('href="../../plants/winter-pine-tree/">Winter Pine Tree</a>'),'Winterlands Winter Pine Tree');
 // Levels: grown trees placed on a map (Tree.* keys) link the plant page; no raw prefab names such as "BananaTree".
 const lv=noImg(dist('levels/dandelion-springs/index.html'));
-assert.ok(lv.includes('<td><a href="../../plants/palm-tree/">Palm Tree</a></td>'));assert.ok(lv.includes('<td><a href="../../plants/banana-tree/">Banana Tree</a></td>'));assert.ok(!/<td>BananaTree<\/td>/.test(lv));
+assert.ok(lv.includes('<a href="../../plants/palm-tree/">Palm Tree</a> ×'));assert.ok(lv.includes('<a href="../../plants/banana-tree/">Banana Tree</a> ×'));/* the raw starting-object table went in PR 141; the Starting conditions list links the plants */assert.ok(!/<td>BananaTree<\/td>/.test(lv));
 let raw=0;for(const d of fs.readdirSync(new URL('../../dist/levels/',import.meta.url))){const f=new URL(`../../dist/levels/${d}/index.html`,import.meta.url);if(fs.existsSync(f)&&/<td>(?:AppleTree|BananaTree|PineTree|FigTree|Palm Tree|Nopal Tree|Mesquite Tree|Halloween Tree)<\/td>/.test(fs.readFileSync(f,'utf8')))raw++}
 assert.equal(raw,0,'level pages with unlinked trees');
 console.log('PASS: plant names link their plant pages on the home page, biome map resources and level starting objects.');

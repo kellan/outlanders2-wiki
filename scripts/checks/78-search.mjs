@@ -9,7 +9,7 @@ assert.ok(!search.includes('data-pagefind-body'),'the search page is not itself 
 const bakery=page('buildings/bakery/');
 assert.ok(bakery.includes('<main id="content" tabindex="-1" data-pagefind-body>'),'article pages are indexed');
 assert.ok(bakery.includes('data-pagefind-filter="section:Buildings"')&&bakery.includes('data-pagefind-meta="title">Bakery</span>'),'section filter and result title');
-assert.ok(bakery.includes('<div class="crumbs" data-pagefind-ignore>')&&bakery.includes('<p class="eyebrow" data-pagefind-ignore>'),'breadcrumbs and eyebrows stay out of excerpts');
+assert.ok(bakery.includes('<div class="crumbs" data-pagefind-ignore>')&&!bakery.includes('class="eyebrow"'),'breadcrumbs stay out of excerpts (building pages have no eyebrow since PR 141)');
 assert.match(page('production-chains/glassworks/'),/data-pagefind-meta="title">Glassworks production chain<\/span>/,'same-named pages get distinct result titles');
 assert.match(page('resources/glass-pane/'),/section:Resources/);assert.match(page('levels/'),/data-pagefind-body/,'directory pages are indexed');
 for(const p of ['building/bakery/','verification/buildings/bakery/'])assert.ok(!page(p).includes('data-pagefind-body'),`${p} is not indexed`);

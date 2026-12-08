@@ -378,7 +378,7 @@
       "id": "105717",
       "game_version": "32",
       "date": "2026-11-19",
-      "change": "Recipe reworked: a worker now cooks 2 StrogMix over one fire into two bowls at once, and the pot splits into 2 Stroganoff by itself. 1 Meat + 1 Mushroom makes 4 Stroganoff (was 8) and the fire costs 0.4 Stick per 4 bowls. Construction work 105 → 90 builder actions; a fire lasts 0.12 days (was 0.1). Cost unchanged.",
+      "change": "Recipe reworked: a worker now cooks two bowls at once over one fire, and the pot splits into 2 Stroganoff by itself. 1 Meat + 1 Mushroom makes 4 Stroganoff (was 8) and the fire costs 0.4 Stick per 4 bowls. Construction work 105 → 90 builder actions; a fire lasts 0.12 days (was 0.1). Cost unchanged.",
       "evidence": {
         "kind": "decoded-data",
         "reference": "Version 32 (build 257) game files compared with version 31 (build 255); research data/release-32-257 and docs/RELEASE-32-257.md."
