@@ -11,6 +11,8 @@
   {"level": "Single_W_Sweetroll-2025-12-12", "question": "How much flour for 100 cookies?", "expect": [{"material": "Flour", "field": "needed", "variant": {"goods": {"Cookie": 100}}}]},
   {"level": "Single_W_Sweetroll-2025-12-12", "question": "What does a Windmill cost to build?", "contains": ["5", "15"]},
   {"level": "Single_W_Sweetroll-2025-12-12", "question": "What should I build first?", "contains": ["Lumberjacks"]},
+  {"level": "Single_W_Sweetroll-2025-12-12", "question": "What makes rbis level hard?", "contains": ["Trading Outpost"]},
+  {"level": "Level03B", "question": "why is this one tricky", "contains": ["Plank"]},
   {"level": "Level03B", "question": "How many planks do I need?", "expect": [{"material": "Plank", "field": "needed"}]},
   {"level": "Level03B", "question": "How much stone?", "expect": [{"material": "Stone", "field": "needed"}]},
   {"level": "Single06.1_C_CraighNaDun", "question": "How many eggs do I need?", "expect": [{"material": "Egg", "field": "needed"}]},

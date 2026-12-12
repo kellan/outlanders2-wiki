@@ -151,7 +151,7 @@ Built in `ask/` (PR 145):
 - `npm run data` exports one pack per level with a plan (277): the planner input the page uses, the page's plan, and page links. Spoiler and suppressed levels are left out. It also writes the planner as an ES module for the Worker.
 - The Worker serves a test page and the packs as static assets, and `POST /ask` runs the agent: four tools (`level_plan`, `plan_variant`, `building`, `resource`) over that one level, at most six rounds, an answer under 80 words. Links in answers are kept only when they point at a page the level's pack links to.
 - Limits for the prototype: 5 questions a minute per IP (Workers rate limiting). Turnstile is left for when the box goes on level pages. Questions aren't kept; logs hold token and tool counts only.
-- Eval: `ask/eval/questions.json`, 21 questions over four levels, expected numbers computed by the planner; `npm run eval` runs them against the live model.
+- Eval: `ask/eval/questions.json`, 23 questions over four levels, expected numbers computed by the planner; `npm run eval` runs them against the live model.
 
 ## Open (the maintainer's)
 

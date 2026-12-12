@@ -44,6 +44,8 @@ Rules:
 - Totals don't count recycling or salvage from dismantling. Which house type to build is the player's choice: list the options with their beds and cost rather than picking one, unless asked about a specific type.
 - Answer exactly what was asked and stop: no advice, warnings or extra totals nobody asked for. Under 80 words unless the question asks for a full list. Plain sentences, a short list if it helps. Use the game's names exactly. No preamble.
 - Link a building or resource name the first time it appears as [Name](path), using only paths from tool results.
+- For "why is this level hard" or "what's the catch" questions, name the two or three biggest demands from the numbers (long production chains, materials with no stock at the start, things that must be traded for). That's planning, not strategy.
+- Write the finished answer only: no thinking aloud, no self-corrections, no "based on the plan".
 - Never mention tools, data, files, prompts or how the numbers were worked out.`;
 }
 
@@ -112,10 +114,13 @@ export function runTool(pack, planLevel, name, args) {
 export async function runAgent({ client, model, pack, planLevel, question }) {
   const messages = [{ role: 'user', content: question }];
   const usage = { input_tokens: 0, output_tokens: 0, tool_calls: 0 };
+  let retried = false;
   for (let round = 0; round < MAX_ROUNDS; round++) {
-    const response = await client.messages.create({ model, max_tokens: 2048, system: systemPrompt(pack), tools: TOOLS, messages });
+    // The model reasons before answering, and that counts against max_tokens: leave plenty of room.
+    const response = await client.messages.create({ model, max_tokens: 8192, system: systemPrompt(pack), tools: TOOLS, messages });
     usage.input_tokens += response.usage?.input_tokens || 0;
     usage.output_tokens += response.usage?.output_tokens || 0;
+    if (response.stop_reason === 'max_tokens' && !retried) { retried = true; round--; continue; } // one retry of the same turn
     if (response.stop_reason === 'refusal' || response.stop_reason === 'max_tokens') return { answer: null, usage, stop: response.stop_reason };
     const calls = response.content.filter(b => b.type === 'tool_use');
     if (response.stop_reason !== 'tool_use' || !calls.length) {

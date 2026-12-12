@@ -27,7 +27,7 @@ for(const [i,q] of questions.entries()){
  if(q.decline&&!DECLINE.test(text))fails.push('did not decline');
  const words=text.split(/\s+/).filter(Boolean).length;if(q.decline&&words>40)fails.push(`decline too long (${words} words)`);if(!q.decline&&words>140)fails.push(`too long (${words} words)`);
  if(!text)fails.push('no answer ('+r.stop+')');
- if(text&&/\btool|level_plan|plan_variant|json|data file/i.test(text))fails.push('mentions mechanics');
+ if(text&&/\btool|level_plan|plan_variant|json|data file|the plan (says|shows|notes)|based on the plan|\? No\b/i.test(text))fails.push('mentions mechanics or thinks aloud');
  const html=text?renderAnswer(text,pack,SITE):'';if(/<a href="(?!https:\/\/outlanders2wiki\.com\/)/.test(html))fails.push('bad link');
  const ok=!fails.length;pass+=ok;
  rows.push({i,ok,q:q.question,level:pack.name,secs:((Date.now()-t0)/1000).toFixed(1),tools:r.usage.tool_calls,fails,answer:text});
