@@ -11,3 +11,5 @@ Nothing changes on reader pages. The prototype lives in `ask/` and runs on its o
 **Not done yet:** Turnstile (needs the box on level pages first), the box on level pages, other languages.
 
 **Check:** `scripts/checks/145-ask-box-prototype.mjs` (packs match the page planner, tool results, links point at built pages, answers are escaped).
+
+**Keys.** The LunaRoute key is a Worker secret and the browser only ever calls `/ask`. `scripts/checks/145-no-keys.mjs` fails the build if an API or private key shows up in tracked files, the built site or the Worker's static files.
