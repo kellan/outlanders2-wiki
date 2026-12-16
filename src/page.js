@@ -47,3 +47,14 @@ function apply(){reset();if(!data||!cur)return;var L=data.languages.filter(funct
 function load(){if(data||!cur)return Promise.resolve();return fetch(new URL('lang.json',base)).then(function(r){return r.json()}).then(function(d){data=d})}
 s.value=cur;if(s.value!==cur)cur='';s.addEventListener('change',function(){cur=s.value;try{cur?localStorage.setItem('o2-lang',cur):localStorage.removeItem('o2-lang')}catch(e){}load().then(apply,function(){})});
 if(cur)load().then(apply,function(){});})();
+
+// Step-by-step lists on workplace pages: each step's bar fills in turn, sped up (long waits still take longest), then it starts again.
+// Plays only while on screen; Pause stops it and shows the plain list. Nothing moves for readers who ask for reduced motion.
+(function(){if(typeof document.querySelectorAll!=='function'||!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+[].forEach.call(document.querySelectorAll('ol.work-steps'),function(ol){var li=[].slice.call(ol.children),i=-1,t=null,paused=false,shown=!window.IntersectionObserver;
+ var btn=document.createElement('button');btn.type='button';btn.className='ws-toggle';btn.textContent='Pause';ol.parentNode.insertBefore(btn,ol);ol.classList.add('ws-live');
+ function reset(){li.forEach(function(x){x.classList.remove('ws-now','ws-done')});i=-1}
+ function next(){t=null;if(paused||!shown)return;if(li[i]){li[i].classList.remove('ws-now');li[i].classList.add('ws-done')}i++;if(i>=li.length){t=setTimeout(function(){reset();next()},1500);return}var d=parseFloat(li[i].getAttribute('data-d'))||1;li[i].style.setProperty('--d',d+'s');void li[i].offsetWidth;li[i].classList.add('ws-now');t=setTimeout(next,d*1000+250)}
+ btn.addEventListener('click',function(){paused=!paused;btn.textContent=paused?'Play':'Pause';clearTimeout(t);t=null;reset();ol.classList.toggle('ws-live',!paused);if(!paused)next()});
+ if(!shown)new IntersectionObserver(function(es){shown=es[0].isIntersecting;if(shown&&!t)next()}).observe(ol);else next()});
+})();
