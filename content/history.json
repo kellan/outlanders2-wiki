@@ -548,6 +548,17 @@
         "kind": "decoded-data",
         "reference": "Version 32 (build 257) level file compared with version 31 (255); research tools/refresh_level_records.py."
       }
+    },
+    {
+      "type": "buildings",
+      "id": "35462",
+      "game_version": "33",
+      "date": "2026-12-19",
+      "change": "Market workers now also gather and store Mushrooms, and the description lists them with Fruits, Veggies, Eggs and Meats.",
+      "evidence": {
+        "kind": "decoded-data",
+        "reference": "Version 33 (build 261) game files compared with version 32 (build 257); research branch codex/macos-33-261-research, data/release-33-261/comparison.json."
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@
     "content/buildings/market/market"
   ],
   "localization_key": "Building.Market",
-  "description": "Market workers gather and store <style=Input>{Resource.Fruit.WithIconPlural}</style>, <style=Input>{Resource.Veggie.WithIconPlural}</style>, <style=Input>{Resource.Egg.WithIconPlural}</style> and <style=Input>{Resource.Meat.WithIconPlural}</style> for convenient access and consumption.",
+  "description": "Market workers gather and store <style=Input>{Resource.Fruit.WithIconPlural}</style>, <style=Input>{Resource.Veggie.WithIconPlural}</style>, <style=Input>{Resource.Egg.WithIconPlural}</style>, <style=Input>{Resource.Meat.WithIconPlural}</style> and <style=Input>{Resource.Mushroom.WithIconPlural}</style> for convenient access and consumption.",
   "is_base_or_campaign_asset": false,
   "max_workers": 3,
   "workplace_config": {
@@ -68,7 +68,8 @@
     287555,
     298352,
     312971,
-    314348
+    314348,
+    "market-mushroom-33"
   ],
   "derived_recipes": [],
   "source": {
