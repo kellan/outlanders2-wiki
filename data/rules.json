@@ -24853,6 +24853,33 @@
           "RequiredEquipmentCategory"
         ]
       }
+    },
+    {
+      "id": "market-mushroom-33",
+      "name": "Mushroom -> ",
+      "root_id": 35462,
+      "inputs": [
+        {
+          "resource_id": 320441,
+          "resource_variation_id": null,
+          "name": "Mushroom",
+          "count": 1
+        }
+      ],
+      "outputs": [],
+      "work_iterations": 0,
+      "partial_output": false,
+      "required_equipment_category_id": null,
+      "resource_source_category_ids": [],
+      "referencing_workspot_ids": [],
+      "source": {
+        "asset_file": "resources.assets",
+        "path_id": null,
+        "class": "FormulaStepBehaviour",
+        "hierarchy_path": "Market/Formulas/Mushroom -> ",
+        "game_version": "33 (261)",
+        "reference": "Version 33 (build 261) game files compared with version 32 (build 257); research branch codex/macos-33-261-research, data/release-33-261/comparison.json."
+      }
     }
   ],
   "needs": [
@@ -37239,7 +37266,7 @@
         "content/buildings/market/market"
       ],
       "localization_key": "Building.Market",
-      "description": "Market workers gather and store <style=Input>{Resource.Fruit.WithIconPlural}</style>, <style=Input>{Resource.Veggie.WithIconPlural}</style>, <style=Input>{Resource.Egg.WithIconPlural}</style> and <style=Input>{Resource.Meat.WithIconPlural}</style> for convenient access and consumption.",
+      "description": "Market workers gather and store <style=Input>{Resource.Fruit.WithIconPlural}</style>, <style=Input>{Resource.Veggie.WithIconPlural}</style>, <style=Input>{Resource.Egg.WithIconPlural}</style>, <style=Input>{Resource.Meat.WithIconPlural}</style> and <style=Input>{Resource.Mushroom.WithIconPlural}</style> for convenient access and consumption.",
       "is_base_or_campaign_asset": false,
       "max_workers": 3,
       "workplace_config": {
@@ -37301,7 +37328,8 @@
         287555,
         298352,
         312971,
-        314348
+        314348,
+        "market-mushroom-33"
       ],
       "derived_recipes": [],
       "source": {
