@@ -1,6 +1,6 @@
 {
   "description": "Editorial spoiler placement is separate from factual release status. Related content can be withheld without asserting that it is unreleased.",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-22",
   "entries": [
     {
       "type": "tournament",
@@ -34,6 +34,30 @@
       "reason": "Added in version 31 as a season name and a Game Center leaderboard only; still no rewards, town style or villagers in version 32. Not seen in game.",
       "highlights": [
         "Only a name and a Game Center leaderboard so far."
+      ]
+    }
+  ],
+  "unused_buildings": [
+    {
+      "name": "Blacksmith",
+      "root": "Blacksmith",
+      "as_of": "2026-12-22",
+      "summary": "Makes iron tools.",
+      "recipes": [
+        "3 Sticks make a forge fire.",
+        "1 Iron makes an axe head, a hammer head or a scythe head.",
+        "1 Stick and a head make an iron axe, hammer or scythe."
+      ]
+    },
+    {
+      "name": "Foundry",
+      "root": "Foundry",
+      "as_of": "2026-12-22",
+      "summary": "Smelts the Iron the Blacksmith uses.",
+      "recipes": [
+        "1 Small Rock makes Rock Dust.",
+        "3 Rock Dust and 2 Sticks make a furnace fire.",
+        "The fire turns into Iron."
       ]
     }
   ]
