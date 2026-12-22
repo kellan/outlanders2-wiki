@@ -1,0 +1,15 @@
+{
+  "id": "market-stores-mushrooms",
+  "target": {
+    "type": "buildings",
+    "id": "35462"
+  },
+  "claim": "Markets can hold Mushrooms.",
+  "status": "confirmed",
+  "evidence": {
+    "kind": "player-report",
+    "game_version": "33 (261)",
+    "date": "2026-12-19",
+    "reference": "Maintainer report, 19 December 2026. Agrees with the version 33 (build 261) game files: a new Market formula takes 1 Mushroom (research branch codex/macos-33-261-research, commit bd58e65, data/release-33-261/comparison.json)."
+  }
+}

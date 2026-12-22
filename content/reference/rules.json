@@ -24853,6 +24853,33 @@
           "RequiredEquipmentCategory"
         ]
       }
+    },
+    {
+      "id": "market-mushroom-33",
+      "name": "Mushroom -> ",
+      "root_id": 35462,
+      "inputs": [
+        {
+          "resource_id": 320441,
+          "resource_variation_id": null,
+          "name": "Mushroom",
+          "count": 1
+        }
+      ],
+      "outputs": [],
+      "work_iterations": 0,
+      "partial_output": false,
+      "required_equipment_category_id": null,
+      "resource_source_category_ids": [],
+      "referencing_workspot_ids": [],
+      "source": {
+        "asset_file": "resources.assets",
+        "path_id": null,
+        "class": "FormulaStepBehaviour",
+        "hierarchy_path": "Market/Formulas/Mushroom -> ",
+        "game_version": "33 (261)",
+        "reference": "Version 33 (build 261) game files compared with version 32 (build 257); research branch codex/macos-33-261-research, data/release-33-261/comparison.json."
+      }
     }
   ],
   "needs": [
