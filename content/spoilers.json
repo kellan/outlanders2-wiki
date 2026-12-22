@@ -59,6 +59,16 @@
         "3 Rock Dust and 2 Sticks make a furnace fire.",
         "The fire turns into Iron."
       ]
+    },
+    {
+      "name": "Dairy Farm",
+      "root": "DairyFarm",
+      "as_of": "2026-12-22",
+      "summary": "Makes Milk.",
+      "recipes": [
+        "Up to 4 workers make Milk without needing any inputs.",
+        "In the game, Cheese Makers milk their own cows instead."
+      ]
     }
   ]
 }
