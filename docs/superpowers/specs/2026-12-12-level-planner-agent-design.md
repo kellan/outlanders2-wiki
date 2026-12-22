@@ -143,6 +143,17 @@ An eval set of about 20 questions with answers the planner can produce (Cookie L
 - Which Claude model, checked against current pricing at build time (a small model is likely enough, since the tools do the arithmetic).
 - Worker framework details, and the prompt wording.
 
+## Phase 2 prototype (12 December 2026)
+
+Decided by the maintainer: the model is `inkling-2-small` on LunaRoute (an LLM gateway that accepts Anthropic Messages requests at `gw.lunaroute.com`), on Cloudflare Workers, with no spend cap.
+
+Built in `ask/` (PR 145):
+- `npm run data` exports one pack per level with a plan (277): the planner input the page uses, the page's plan, and page links. Spoiler and suppressed levels are left out. It also writes the planner as an ES module for the Worker.
+- The Worker serves a test page and the packs as static assets, and `POST /ask` runs the agent: four tools (`level_plan`, `plan_variant`, `building`, `resource`) over that one level, at most six rounds, an answer under 80 words. Links in answers are kept only when they point at a page the level's pack links to.
+- Limits for the prototype: 5 questions a minute per IP (Workers rate limiting). Turnstile is left for when the box goes on level pages. Questions aren't kept; logs hold token and tool counts only.
+- Eval: `ask/eval/questions.json`, 23 questions over four levels, expected numbers computed by the planner; `npm run eval` runs them against the live model.
+
 ## Open (the maintainer's)
 
-See the questions sent with this draft: the spend cap, where the Worker runs, and whether questions are kept.
+- When to put the box on level pages (and Turnstile with it).
+- Whether to keep questions to grow the eval set.

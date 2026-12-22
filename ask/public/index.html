@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ask about a level · Outlanders 2 Wiki (test)</title>
+<style>
+:root{--ink:#1d1f1c;--muted:#5d625a;--line:#d6d8d2;--bg:#fbfbf9;--link:#1f5f8b}
+@media (prefers-color-scheme:dark){:root{--ink:#e6e7e3;--muted:#a3a79f;--line:#3a3d38;--bg:#181a17;--link:#8cc0e6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:42rem;margin:0 auto;padding:2rem 1rem 4rem}
+h1{font-size:1.5rem;margin:0 0 1.5rem}
+label{display:block;font-weight:600;margin:1rem 0 .35rem}
+select,input,button{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:4px;padding:.5rem .6rem}
+select,input{width:100%}
+form .row{display:flex;gap:.5rem}
+form .row input{flex:1}
+button{cursor:pointer;font-weight:600}
+button:disabled{opacity:.6;cursor:default}
+.note{color:var(--muted);font-size:.9rem;margin:.5rem 0 0}
+#answer{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1rem}
+#answer:empty{display:none}
+a{color:var(--link)}
+.error{color:#a13a2b}
+</style>
+</head>
+<body>
+<main>
+<h1>Ask about a level</h1>
+<form id="ask">
+  <label for="level">Level</label>
+  <select id="level" required></select>
+  <label for="q">Question</label>
+  <div class="row">
+    <input id="q" name="q" maxlength="300" required placeholder="How much Stone and Clay do I need?">
+    <button type="submit">Ask</button>
+  </div>
+  <p class="note">Answers are worked out from this wiki’s data.</p>
+</form>
+<div id="answer" aria-live="polite"></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+fetch('index.json').then(r=>r.json()).then(levels=>{
+  const want=new URLSearchParams(location.search).get('level');
+  $('#level').innerHTML=levels.map(l=>`<option value="${l.id}">${l.name.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}</option>`).join('');
+  $('#level').value=want&&levels.some(l=>l.id===want)?want:(levels.find(l=>l.name==='Cookie Loops')||levels[0]).id;
+});
+$('#ask').onsubmit=async e=>{
+  e.preventDefault();const btn=$('#ask button'),out=$('#answer');btn.disabled=true;out.textContent='Working it out…';
+  try{const r=await fetch('ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({level:$('#level').value,question:$('#q').value})});
+    const d=await r.json();if(d.html)out.innerHTML=d.html;else{out.innerHTML='';const p=document.createElement('p');p.className='error';p.textContent=d.error||'Something went wrong.';out.append(p)}}
+  catch{out.innerHTML='<p class="error">Couldn’t reach the server. Try again.</p>'}
+  btn.disabled=false};
+</script>
+</body>
+</html>

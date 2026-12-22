@@ -1,0 +1,1 @@
+Behind the scenes: a test version of an "Ask about this level" box that answers planning questions with the same numbers as each level's "What you'll build" section. It isn't on level pages yet (145).
